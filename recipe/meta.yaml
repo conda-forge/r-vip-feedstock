@@ -3,7 +3,7 @@
 
 package:
   name: r-vip
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7252281b986b2ac369f74d7768d0da338207089c8592fe9cca28629f4f688554
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
